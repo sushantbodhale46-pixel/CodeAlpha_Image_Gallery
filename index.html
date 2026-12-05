@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="A curated, responsive image gallery built with HTML, CSS and JavaScript.">
+  <title>Frame — Curated Image Gallery</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Frame home">
+        <span class="brand-mark">F.</span>
+        <span>frame<span class="brand-dot">.</span></span>
+      </a>
+      <span class="topbar-note">A LITTLE INSPIRATION, EVERY DAY</span>
+      <a class="top-link" href="#gallery">Explore gallery <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE ART OF SEEING</p>
+          <h1>Moments worth<br><em>looking at.</em></h1>
+          <p class="hero-description">A curated collection of places, details, and fleeting moments. Explore the world, one frame at a time.</p>
+          <a class="hero-cta" href="#gallery">Discover the collection <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-visual" aria-label="Mountain landscape photograph">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1100&q=85" alt="Dramatic mountain peaks beneath a soft sky">
+          <div class="hero-image-label"><span>01 / 06</span><span>THE GREAT OUTDOORS</span></div>
+          <span class="hero-stamp">EST.<br>2026</span>
+        </div>
+        <div class="hero-index">01 — 06</div>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> THE COLLECTION</p>
+            <h2>Find your <em>frame.</em></h2>
+          </div>
+          <p class="collection-count"><span id="visible-count">12</span> curated photographs</p>
+        </div>
+
+        <div class="gallery-toolbar">
+          <div class="filters" role="group" aria-label="Filter images by category">
+            <button class="filter-btn active" data-filter="all" type="button">All <span>12</span></button>
+            <button class="filter-btn" data-filter="nature" type="button">Nature</button>
+            <button class="filter-btn" data-filter="architecture" type="button">Architecture</button>
+            <button class="filter-btn" data-filter="travel" type="button">Travel</button>
+            <button class="filter-btn" data-filter="people" type="button">People</button>
+          </div>
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="gallery-search" type="search" placeholder="Search photographs..." autocomplete="off" aria-label="Search photographs">
+            <kbd>⌘ K</kbd>
+          </label>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid" aria-live="polite">
+          <article class="gallery-card tall" data-category="nature" data-title="Into the wild" data-location="Dolomites, Italy">
+            <button class="image-button" type="button" aria-label="View Into the wild">
+              <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=900&q=85" alt="Deer standing in a sunlit forest" loading="lazy">
+              <span class="image-overlay"><span class="view-icon">↗</span></span>
+            </button>
+            <div class="card-caption"><div><h3>Into the wild</h3><p>Dolomites, Italy</p></div><span class="card-number">01</span></div>
+          </article>
+
+          <article class="gallery-card" data-category="architecture" data-title="Quiet geometry" data-location="Copenhagen, Denmark">
+            <button class="image-button" type="button" aria-label="View Quiet geometry">
+              <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=85" alt="Minimal modern white architecture" loading="lazy">
+              <span class="image-overlay"><span class="view-icon">↗</span></span>
+            </button>
+            <div class="card-caption"><div><h3>Quiet geometry</h3><p>Copenhagen, Denmark</p></div><span class="card-number">02</span></div>
+          </article>
+
+          <article class="gallery-card" data-category="travel" data-title="Golden streets" data-location="Chefchaouen, Morocco">
+            <button class="image-button" type="button" aria-label="View Golden streets">
+              <img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?auto=format&fit=crop&w=900&q=85" alt="Colorful narrow street in an old town" loading="lazy">
+              <span class="image-overlay"><span class="view-icon">↗</span></span>
+            </button>
+            <div class="card-caption"><div><h3>Golden streets</h3><p>Chefchaouen, Morocco</p></div><span class="card-number">03</span></div>
+          </article>
+
+          <article class="gallery-card wide" data-category="nature" data-title="A softer horizon" data-location="Iceland">
+            <button class="image-button" type="button" aria-label="View A softer horizon">
+              <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85" alt="Peaceful lake surrounded by mountains" loading="lazy">
+              <span class="image-overlay"><span class="view-icon">↗</span></span>
+            </button>
+            <div class="card-caption"><div><h3>A softer horizon</h3><p>Iceland</p></div><span class="card-number">04</span></div>
+          </article>
+
+          <article class="gallery-card" data-category="people" data-title="Everyday stories" data-location="The city">
+            <button class="image-button" type="button" aria-label="View Everyday stories">
+              <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=85" alt="Portrait of a man outdoors" loading="lazy">
+              <span class="image-overlay"><span class="view-icon">↗</span></span>
+            </button>
+            <div class="card-caption"><div><h3>Everyday stories</h3><p>The city</p></div><span class="card-number">05</span></div>
+          </article>
+
+          <article class="gallery-card tall" data-category="travel" data-title="Beyond the blue" data-location="Amalfi Coast, Italy">
+            <button class="image-button" type="button" aria-label="View Beyond the blue">
+              <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=85" alt="Coastal Italian village overlooking the sea" loading="lazy">
+              <span class="image-overlay"><span class="view-icon">↗</span></span>
+            </button>
+            <div class="card-caption"><div><h3>Beyond the blue</h3><p>Amalfi Coast, Italy</p></div><span class="card-number">06</span></div>
+          </article>
+
+          <article class="gallery-card" data-category="nature" data-title="Into the green" data-location="Pacific Northwest">
+            <button class="image-button" type="button" aria-label="View Into the green">
+              <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=85" alt="Sunlight filtering through a green forest" loading="lazy">
+              <span class="image-overlay"><span class="view-icon">↗</span></span>
+            </button>
+            <div class="card-caption"><div><h3>Into the green</h3><p>Pacific Northwest</p></div><span class="card-number">07</span></div>
+          </article>
+
+          <article class="gallery-card" data-category="architecture" data-title="Lines of light" data-location="Lisbon, Portugal">
+            <button class="image-button" type="button" aria-label="View Lines of light">
+              <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=85" alt="Contemporary building facade and geometric lines" loading="lazy">
+              <span class="image-overlay"><span class="view-icon">↗</span></span>
+            </button>
+            <div class="card-caption"><div><h3>Lines of light</h3><p>Lisbon, Portugal</p></div><span class="card-number">08</span></div>
+          </article>
+
+          <article class="gallery-card wide" data-category="travel" data-title="Somewhere in between" data-location="Swiss Alps">
+            <button class="image-button" type="button" aria-label="View Somewhere in between">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85" alt="Open landscape with a winding road and mountains" loading="lazy">
+              <span class="image-overlay"><span class="view-icon">↗</span></span>
+            </button>
+            <div class="card-caption"><div><h3>Somewhere in between</h3><p>Swiss Alps</p></div><span class="card-number">09</span></div>
+          </article>
+
+          <article class="gallery-card" data-category="people" data-title="A moment of calm" data-location="Sunday afternoon">
+            <button class="image-button" type="button" aria-label="View A moment of calm">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85" alt="Natural light portrait of a woman" loading="lazy">
+              <span class="image-overlay"><span class="view-icon">↗</span></span>
+            </button>
+            <div class="card-caption"><div><h3>A moment of calm</h3><p>Sunday afternoon</p></div><span class="card-number">10</span></div>
+          </article>
+
+          <article class="gallery-card" data-category="nature" data-title="After the rain" data-location="The highlands">
+            <button class="image-button" type="button" aria-label="View After the rain">
+              <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=85" alt="Mountain lake after the rain" loading="lazy">
+              <span class="image-overlay"><span class="view-icon">↗</span></span>
+            </button>
+            <div class="card-caption"><div><h3>After the rain</h3><p>The highlands</p></div><span class="card-number">11</span></div>
+          </article>
+
+          <article class="gallery-card" data-category="architecture" data-title="The open space" data-location="Berlin, Germany">
+            <button class="image-button" type="button" aria-label="View The open space">
+              <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=85" alt="Modern architectural details" loading="lazy">
+              <span class="image-overlay"><span class="view-icon">↗</span></span>
+            </button>
+            <div class="card-caption"><div><h3>The open space</h3><p>Berlin, Germany</p></div><span class="card-number">12</span></div>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No photographs found. Try another search or category.</p>
+      </section>
+
+      <section class="closing-note">
+        <span class="closing-asterisk">✳</span>
+        <p>Look closer. Find something beautiful.</p>
+        <span class="closing-caption">FRAME — A VISUAL JOURNAL</span>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="#"><span class="brand-mark">F.</span><span>frame<span class="brand-dot">.</span></span></a>
+      <p>Designed & built with curiosity.</p>
+      <span>© 2026 FRAME GALLERY</span>
+    </footer>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close image preview">×</button>
+    <button class="lightbox-arrow lightbox-prev" id="lightbox-prev" type="button" aria-label="Previous image">←</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-image" src="" alt="">
+      <figcaption><div><h2 id="lightbox-title"></h2><p id="lightbox-location"></p></div><span id="lightbox-counter"></span></figcaption>
+    </figure>
+    <button class="lightbox-arrow lightbox-next" id="lightbox-next" type="button" aria-label="Next image">→</button>
+    <p class="lightbox-hint">USE ← → TO NAVIGATE <span>·</span> ESC TO CLOSE</p>
+  </div>
+</body>
+</html>
